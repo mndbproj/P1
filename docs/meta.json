@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-06T05:02:04.210921+00:00",
-  "total_count": 128,
-  "alive_count": 5,
+  "updated_at": "2026-12-06T14:59:00.641255+00:00",
+  "total_count": 123,
+  "alive_count": 2,
   "by_protocol": {
-    "socks4": 23,
-    "socks5": 105
+    "socks4": 19,
+    "socks5": 104
   },
   "by_source": {
-    "geo-filtered": 21,
-    "monosans": 2,
-    "proxifly": 91,
+    "proxifly": 92,
+    "proxyscrape": 1,
     "geonode": 12,
+    "geo-filtered": 16,
     "spys.one": 2
   }
 }

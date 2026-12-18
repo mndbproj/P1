@@ -1,33 +1,53 @@
 [
   {
+    "ip": "93.118.148.135",
+    "port": 1080,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.983649+00:00",
+    "alive": true,
+    "latency_ms": 977
+  },
+  {
     "ip": "94.183.150.152",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.990713+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.996500+00:00",
     "alive": true,
-    "latency_ms": 1250
+    "latency_ms": 1163
   },
   {
-    "ip": "78.38.67.210",
-    "port": 3636,
+    "ip": "94.183.225.242",
+    "port": 30000,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.985628+00:00",
+    "alive": true,
+    "latency_ms": 1190
+  },
+  {
+    "ip": "93.118.135.176",
+    "port": 1080,
     "protocol": "socks4",
     "country": "IR",
     "source": "monosans",
-    "checked_at": "2026-12-18T00:05:33.926862+00:00",
+    "checked_at": "2026-12-18T09:02:54.981619+00:00",
     "alive": true,
-    "latency_ms": 2064
+    "latency_ms": 1967
   },
   {
-    "ip": "93.118.165.134",
+    "ip": "5.200.77.186",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.984247+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.973793+00:00",
     "alive": true,
-    "latency_ms": 2335
+    "latency_ms": 2317
   },
   {
     "ip": "213.176.74.119",
@@ -35,29 +55,39 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.985186+00:00",
+    "checked_at": "2026-12-18T09:02:54.989662+00:00",
     "alive": true,
-    "latency_ms": 2932
+    "latency_ms": 3733
   },
   {
-    "ip": "93.118.148.135",
+    "ip": "5.160.103.246",
+    "port": 8080,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "monosans",
+    "checked_at": "2026-12-18T09:02:54.979609+00:00",
+    "alive": true,
+    "latency_ms": 4003
+  },
+  {
+    "ip": "185.187.48.202",
     "port": 1080,
     "protocol": "socks4",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.982314+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.984911+00:00",
     "alive": true,
-    "latency_ms": 2954
+    "latency_ms": 4164
   },
   {
-    "ip": "2.179.71.54",
-    "port": 1080,
-    "protocol": "socks5",
+    "ip": "78.38.67.210",
+    "port": 3636,
+    "protocol": "socks4",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.984744+00:00",
+    "source": "monosans",
+    "checked_at": "2026-12-18T09:02:54.982265+00:00",
     "alive": true,
-    "latency_ms": 4569
+    "latency_ms": 5152
   },
   {
     "ip": "31.57.178.174",
@@ -65,29 +95,19 @@
     "protocol": "socks4",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.978513+00:00",
+    "checked_at": "2026-12-18T09:02:54.978935+00:00",
     "alive": true,
-    "latency_ms": 8335
+    "latency_ms": 8344
   },
   {
-    "ip": "93.118.160.1",
-    "port": 1080,
-    "protocol": "socks5",
+    "ip": "81.91.157.133",
+    "port": 5678,
+    "protocol": "socks4",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.977355+00:00",
+    "checked_at": "2026-12-18T09:02:54.978318+00:00",
     "alive": true,
-    "latency_ms": 8425
-  },
-  {
-    "ip": "5.144.133.195",
-    "port": 9050,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.987267+00:00",
-    "alive": true,
-    "latency_ms": 17071
+    "latency_ms": 9015
   },
   {
     "ip": "151.243.153.157",
@@ -95,17 +115,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.985656+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "95.81.93.93",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.994895+00:00",
+    "checked_at": "2026-12-18T09:02:54.990277+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -115,7 +125,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.991755+00:00",
+    "checked_at": "2026-12-18T09:02:54.997794+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -125,47 +135,47 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.991243+00:00",
+    "checked_at": "2026-12-18T09:02:54.997139+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "5.200.77.186",
+    "ip": "95.81.93.93",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.976723+00:00",
+    "checked_at": "2026-12-18T09:02:55.126388+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "94.183.206.215",
+    "ip": "93.118.116.54",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.995483+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.989044+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.59.120.206",
-    "port": 9050,
+    "ip": "85.185.48.55",
+    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.990032+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.988411+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.59.120.206",
-    "port": 40000,
+    "ip": "93.118.165.134",
+    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.988686+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.977638+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -175,17 +185,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:24.575008+00:00",
+    "checked_at": "2026-12-18T09:02:57.290782+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "5.160.103.246",
-    "port": 8080,
-    "protocol": "socks4",
+    "ip": "84.241.16.13",
+    "port": 1080,
+    "protocol": "socks5",
     "country": "IR",
-    "source": "monosans",
-    "checked_at": "2026-12-18T00:05:22.979069+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.975851+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -195,7 +205,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.319762+00:00",
+    "checked_at": "2026-12-18T09:02:58.722583+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -205,7 +215,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.550132+00:00",
+    "checked_at": "2026-12-18T09:02:58.983159+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -215,7 +225,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.721056+00:00",
+    "checked_at": "2026-12-18T09:02:59.112516+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -225,7 +235,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.832012+00:00",
+    "checked_at": "2026-12-18T09:02:59.148701+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -235,97 +245,27 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.994139+00:00",
+    "checked_at": "2026-12-18T09:03:00.134700+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "93.118.135.176",
-    "port": 1080,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.981227+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "81.91.157.133",
-    "port": 5678,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "monosans",
-    "checked_at": "2026-12-18T00:05:22.977999+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "94.183.236.9",
+    "ip": "2.179.71.54",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:26.569205+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.974837+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "84.241.25.131",
-    "port": 10808,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:27.554032+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "213.176.74.119",
-    "port": 1080,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.983815+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "84.241.16.13",
+    "ip": "93.118.160.1",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "monosans",
-    "checked_at": "2026-12-18T00:05:22.975102+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "84.241.2.96",
-    "port": 1080,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxygenerator-stable",
-    "checked_at": "2026-12-18T00:05:22.976103+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "87.107.74.39",
-    "port": 1028,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.983348+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "217.218.242.75",
-    "port": 5678,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.982888+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.976721+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -335,17 +275,47 @@
     "protocol": "socks4",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.980609+00:00",
+    "checked_at": "2026-12-18T09:02:54.980962+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.56.19.26",
+    "ip": "93.118.127.155",
+    "port": 1080,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.984289+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "217.218.242.75",
+    "port": 5678,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.986359+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "87.107.74.39",
+    "port": 1028,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.986973+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "93.118.123.196",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.992180+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.987646+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -355,7 +325,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.986808+00:00",
+    "checked_at": "2026-12-18T09:02:54.990949+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -365,27 +335,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.988181+00:00",
+    "checked_at": "2026-12-18T09:02:54.992835+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "93.118.123.196",
-    "port": 1080,
+    "ip": "31.59.120.206",
+    "port": 40000,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.986050+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "45.135.241.234",
-    "port": 1081,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.989094+00:00",
+    "checked_at": "2026-12-18T09:02:54.993905+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -395,7 +355,37 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.989539+00:00",
+    "checked_at": "2026-12-18T09:02:54.995136+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "45.135.241.234",
+    "port": 1081,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.994524+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.59.120.206",
+    "port": 9050,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.995714+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.56.19.26",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.998571+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -405,7 +395,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.992636+00:00",
+    "checked_at": "2026-12-18T09:02:54.999273+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -415,7 +405,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.993816+00:00",
+    "checked_at": "2026-12-18T09:02:55.000575+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -425,27 +415,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.994286+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.14.23",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.996529+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.14.13",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.996058+00:00",
+    "checked_at": "2026-12-18T09:02:55.001204+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -455,17 +425,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.985697+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.14.43",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.076655+00:00",
+    "checked_at": "2026-12-18T09:03:02.996171+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -475,37 +435,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.998186+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.243.177.91",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.004566+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.243.177.91",
-    "port": 1081,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.003561+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "31.58.79.221",
-    "port": 1443,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.988364+00:00",
+    "checked_at": "2026-12-18T09:03:03.010483+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -515,37 +445,57 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.987716+00:00",
+    "checked_at": "2026-12-18T09:02:54.992244+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.58.144.19",
+    "ip": "94.183.236.9",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.162867+00:00",
+    "checked_at": "2026-12-18T09:03:02.985180+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "151.241.14.38",
+    "ip": "31.58.79.221",
+    "port": 1443,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.001566+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "94.183.206.215",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.161591+00:00",
+    "checked_at": "2026-12-18T09:02:55.142428+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.57.219.168",
-    "port": 6002,
+    "ip": "151.241.14.13",
+    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.045775+00:00",
+    "checked_at": "2026-12-18T09:02:55.162762+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "84.241.25.131",
+    "port": 10808,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:02.992161+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -555,37 +505,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.985956+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.100.164",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.166342+00:00",
+    "checked_at": "2026-12-18T09:03:02.996930+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
     "ip": "5.144.133.195",
     "port": 9050,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.981870+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.14.37",
-    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.217777+00:00",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.991596+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -595,7 +525,67 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.987727+00:00",
+    "checked_at": "2026-12-18T09:03:03.000190+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "5.144.133.195",
+    "port": 9050,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.982975+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.243.177.91",
+    "port": 1081,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.128716+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.243.177.91",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.140660+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.57.219.168",
+    "port": 6002,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.151244+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.241.14.23",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:55.271611+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.241.100.164",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.238196+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -605,7 +595,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.180885+00:00",
+    "checked_at": "2026-12-18T09:03:03.268295+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -615,27 +605,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.171555+00:00",
+    "checked_at": "2026-12-18T09:03:03.256964+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "151.241.14.34",
+    "ip": "151.241.14.43",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.446929+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "81.29.249.82",
-    "port": 5071,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.351480+00:00",
+    "checked_at": "2026-12-18T09:02:55.409530+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -645,37 +625,67 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.221039+00:00",
+    "checked_at": "2026-12-18T09:03:03.299062+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "151.243.93.215",
+    "ip": "151.241.14.38",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.142195+00:00",
+    "checked_at": "2026-12-18T09:02:55.960435+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "151.243.93.243",
+    "ip": "31.58.144.19",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.148694+00:00",
+    "checked_at": "2026-12-18T09:02:56.159659+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "151.243.93.249",
+    "ip": "81.29.249.82",
+    "port": 5071,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.969627+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.241.14.37",
     "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.165319+00:00",
+    "checked_at": "2026-12-18T09:02:56.175947+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "87.107.68.231",
+    "port": 1081,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:54.999939+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.241.14.34",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:02:56.393449+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -685,17 +695,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:23.920592+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.243.93.244",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.147859+00:00",
+    "checked_at": "2026-12-18T09:02:56.466889+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -705,7 +705,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:24.241279+00:00",
+    "checked_at": "2026-12-18T09:02:56.948956+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -715,7 +715,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:24.576132+00:00",
+    "checked_at": "2026-12-18T09:02:57.426154+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -725,47 +725,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:24.731271+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "94.183.170.105",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.997320+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "188.213.196.103",
-    "port": 10808,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:32.798809+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "217.60.71.57",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:33.028208+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "95.81.96.158",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:33.214851+00:00",
+    "checked_at": "2026-12-18T09:02:58.016488+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -775,17 +735,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.514120+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "2.184.51.130",
-    "port": 10800,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:33.523863+00:00",
+    "checked_at": "2026-12-18T09:02:58.915658+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -795,7 +745,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.917600+00:00",
+    "checked_at": "2026-12-18T09:02:59.255142+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -805,7 +755,37 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:25.936823+00:00",
+    "checked_at": "2026-12-18T09:02:59.287497+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "188.213.196.103",
+    "port": 10808,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:07.296563+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "217.60.71.57",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:07.514439+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "95.81.96.158",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:07.676795+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -815,67 +795,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:26.166160+00:00",
+    "checked_at": "2026-12-18T09:03:00.278913+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.59.120.33",
-    "port": 8080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:26.543470+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "5.198.179.172",
+    "ip": "2.184.51.130",
     "port": 10800,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:34.553240+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "46.38.138.184",
-    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:26.755948+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "37.32.43.137",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:27.784996+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "87.107.68.231",
-    "port": 1081,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:22.979840+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "87.107.68.231",
-    "port": 1081,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:22.993214+00:00",
+    "checked_at": "2026-12-18T09:03:08.287449+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -885,7 +815,47 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.263048+00:00",
+    "checked_at": "2026-12-18T09:03:03.417133+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "87.107.68.231",
+    "port": 1081,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:02:54.980358+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "37.32.26.209",
+    "port": 9,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "spys.one",
+    "checked_at": "2026-12-18T09:03:10.383405+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.59.120.33",
+    "port": 8080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:02.979653+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "37.32.43.137",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:02.994151+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -895,47 +865,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.988973+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "94.183.232.82",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.989532+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "151.241.100.234",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.994952+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "83.147.217.103",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.998796+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "31.56.177.153",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.001765+00:00",
+    "checked_at": "2026-12-18T09:03:03.002477+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -945,7 +875,57 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.996040+00:00",
+    "checked_at": "2026-12-18T09:03:03.005197+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "94.183.170.105",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.007191+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.241.100.234",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.004360+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "94.183.232.82",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.003643+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "83.147.217.103",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.011274+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.56.177.153",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.018316+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -955,7 +935,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.002563+00:00",
+    "checked_at": "2026-12-18T09:03:03.128287+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -965,7 +945,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.005230+00:00",
+    "checked_at": "2026-12-18T09:03:03.150372+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -975,17 +955,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.085891+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "94.183.183.71",
-    "port": 1080,
-    "protocol": "socks5",
-    "country": "IR",
-    "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.144284+00:00",
+    "checked_at": "2026-12-18T09:03:03.167325+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -995,17 +965,77 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:30.997995+00:00",
+    "checked_at": "2026-12-18T09:03:03.008167+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "31.59.234.26",
-    "port": 40001,
+    "ip": "151.243.93.215",
+    "port": 1080,
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.185654+00:00",
+    "checked_at": "2026-12-18T09:03:03.188339+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "94.183.183.71",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.197279+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "46.38.138.184",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:02.989187+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.243.93.244",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.199924+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.243.93.243",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.212825+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "151.243.93.249",
+    "port": 1080,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.217881+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "5.198.179.172",
+    "port": 10800,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:03:10.982930+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1015,7 +1045,17 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.197063+00:00",
+    "checked_at": "2026-12-18T09:03:03.283815+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "31.59.234.26",
+    "port": 40001,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "proxifly",
+    "checked_at": "2026-12-18T09:03:03.280769+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1025,7 +1065,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.221573+00:00",
+    "checked_at": "2026-12-18T09:03:03.322669+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1035,7 +1075,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.226921+00:00",
+    "checked_at": "2026-12-18T09:03:03.379800+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1045,7 +1085,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.313614+00:00",
+    "checked_at": "2026-12-18T09:03:03.624956+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1055,7 +1095,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.402912+00:00",
+    "checked_at": "2026-12-18T09:03:03.993243+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1065,7 +1105,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.452240+00:00",
+    "checked_at": "2026-12-18T09:03:04.166830+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1075,7 +1115,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.584109+00:00",
+    "checked_at": "2026-12-18T09:03:04.178244+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1085,7 +1125,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.641074+00:00",
+    "checked_at": "2026-12-18T09:03:04.183229+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1095,7 +1135,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.824024+00:00",
+    "checked_at": "2026-12-18T09:03:04.271470+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1105,7 +1145,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.880291+00:00",
+    "checked_at": "2026-12-18T09:03:04.400135+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1115,7 +1155,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.891388+00:00",
+    "checked_at": "2026-12-18T09:03:04.476173+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1125,7 +1165,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.922826+00:00",
+    "checked_at": "2026-12-18T09:03:04.951305+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1135,7 +1175,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:31.944662+00:00",
+    "checked_at": "2026-12-18T09:03:05.435377+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1145,7 +1185,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:32.250450+00:00",
+    "checked_at": "2026-12-18T09:03:06.025929+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1155,7 +1195,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:32.585341+00:00",
+    "checked_at": "2026-12-18T09:03:06.925001+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1165,7 +1205,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:32.739753+00:00",
+    "checked_at": "2026-12-18T09:03:07.264436+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1175,7 +1215,7 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:33.361095+00:00",
+    "checked_at": "2026-12-18T09:03:07.792170+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1185,17 +1225,27 @@
     "protocol": "socks5",
     "country": "IR",
     "source": "proxifly",
-    "checked_at": "2026-12-18T00:05:33.781827+00:00",
+    "checked_at": "2026-12-18T09:03:08.532381+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "217.66.207.3",
-    "port": 33333,
+    "ip": "213.176.74.119",
+    "port": 19,
+    "protocol": "socks5",
+    "country": "IR",
+    "source": "spys.one",
+    "checked_at": "2026-12-18T09:03:10.126376+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "93.118.114.103",
+    "port": 1080,
     "protocol": "socks4",
     "country": "IR",
-    "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:33.938700+00:00",
+    "source": "proxygenerator-stable",
+    "checked_at": "2026-12-18T09:03:10.569150+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1205,17 +1255,7 @@
     "protocol": "socks4",
     "country": "IR",
     "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:34.175611+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "46.100.44.35",
-    "port": 1086,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:34.820064+00:00",
+    "checked_at": "2026-12-18T09:03:10.999502+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1225,27 +1265,17 @@
     "protocol": "socks4",
     "country": "IR",
     "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:35.026822+00:00",
+    "checked_at": "2026-12-18T09:03:11.014756+00:00",
     "alive": false,
     "latency_ms": null
   },
   {
-    "ip": "188.136.154.199",
-    "port": 7060,
+    "ip": "217.66.207.3",
+    "port": 33333,
     "protocol": "socks4",
     "country": "IR",
     "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:35.794319+00:00",
-    "alive": false,
-    "latency_ms": null
-  },
-  {
-    "ip": "46.209.207.148",
-    "port": 8080,
-    "protocol": "socks4",
-    "country": "IR",
-    "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:35.990675+00:00",
+    "checked_at": "2026-12-18T09:03:11.015616+00:00",
     "alive": false,
     "latency_ms": null
   },
@@ -1255,7 +1285,47 @@
     "protocol": "socks4",
     "country": "IR",
     "source": "geo-filtered",
-    "checked_at": "2026-12-18T00:05:36.371042+00:00",
+    "checked_at": "2026-12-18T09:03:11.012604+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "46.209.207.148",
+    "port": 8080,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:03:11.011760+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "80.191.40.41",
+    "port": 5678,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:03:11.013937+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "185.118.153.110",
+    "port": 8080,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:03:11.019196+00:00",
+    "alive": false,
+    "latency_ms": null
+  },
+  {
+    "ip": "188.136.154.199",
+    "port": 7060,
+    "protocol": "socks4",
+    "country": "IR",
+    "source": "geo-filtered",
+    "checked_at": "2026-12-18T09:03:11.027244+00:00",
     "alive": false,
     "latency_ms": null
   }
